@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es-DO">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Diseña tu cuadro artesanal | ARMODI Arte Curado</title>
+<meta name="description" content="Crea tu cuadro o tus borlas en fibras naturales: elige forma, fibra y colores, míralo sobre una foto de tu pared y pídelo a ARMODI por WhatsApp.">
+<!-- Es una demo: esta línea evita que Google la muestre. Quitarla en la web final. -->
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0A0A0A">
+<meta property="og:title" content="Diseña tu cuadro | ARMODI">
+<meta property="og:image" content="img/jakono.webp">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script src="config.js" defer></script>
+<script src="comun.js" defer></script>
+<script src="motor.js" defer></script>
+<script src="disena.js" defer></script>
+</head>
+<body class="estudio">
+<header class="cab">
+  <a href="index.html" class="cab-logo" aria-label="ARMODI, volver al inicio"><img src="img/logo-w.webp" width="440" height="123" alt="ARMODI"></a>
+  <nav aria-label="Principal" id="menu">
+    <a href="index.html#coleccion">Colección</a><a href="index.html#mesas">Mesas</a><a href="index.html#taller">El taller</a><a href="index.html#envios">Envíos</a><a href="disena.html" class="nav-dis" aria-current="page">Diseña tu cuadro</a>
+  </nav>
+  <a class="btn wa cab-wa" data-wa="Hola, ARMODI. Vi su página web y quiero más información."><svg aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp</a>
+  <button type="button" class="burg" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
+</header>
+
+<main class="dis" id="disena">
+  <div class="dis-cab">
+    <h1>Diseña <em id="que">tu cuadro</em></h1>
+    <div class="modo" role="group" aria-label="Qué quieres diseñar"><button type="button" data-pieza="cuadro">Cuadro</button><button type="button" data-pieza="borlas">Borlas</button></div>
+  </div>
+  <div class="mesa">
+    <div class="escena">
+      <canvas id="vista" role="img" aria-label="Vista previa de tu diseño"></canvas>
+      <div class="esc-top">
+        <div class="ver" role="group" aria-label="Vista"><button type="button" data-ver="pared">En la pared</button><button type="button" data-ver="cerca">De cerca</button></div>
+        <button type="button" class="chip" id="mezclar">Otra versión</button>
+      </div>
+      <p class="esc-pista" id="pista" aria-live="polite"></p>
+    </div>
+    <div class="panel">
+      <div class="pasos" id="pasos" role="tablist" aria-label="Pasos"></div>
+      <div class="paso" id="paso" role="tabpanel" tabindex="-1"></div>
+      <div class="paso-nav"><button type="button" class="lig" id="atras">Atrás</button><button type="button" class="btn cla" id="sigue">Siguiente</button></div>
+    </div>
+  </div>
+  <section class="resumen" aria-labelledby="t-res">
+    <div><h2 id="t-res">Tu diseño</h2><dl id="resumen"></dl></div>
+    <div class="res-precio">
+      <p>Precio estimado <span class="ej">ejemplo</span></p>
+      <p class="precio" id="precio" aria-live="polite"></p>
+      <p class="res-nota">Cifra de muestra, no es una tarifa de ARMODI. El precio final se confirma por WhatsApp, sin compromiso.</p>
+      <a class="btn wa gr" id="pedir" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>Enviar mi diseño</a>
+      <button type="button" class="lig" id="guardar">Guardar imagen para adjuntarla</button>
+    </div>
+  </section>
+</main>
+<footer class="pie corto"><p><a href="index.html">Volver a ARMODI</a></p><p class="demo">Página de muestra preparada por Novix Studio. Los precios y las opciones marcadas como «ejemplo» están pendientes de confirmar con ARMODI.</p></footer>
+</body>
+</html>
