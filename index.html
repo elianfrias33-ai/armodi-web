@@ -12,24 +12,21 @@
 <meta property="og:description" content="Lujo artesanal caribeño en fibras naturales, hecho a mano y diseñado por una arquitecta.">
 <meta property="og:image" content="img/entorchado.webp">
 <meta property="og:type" content="website">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="img/hero-m.webp" as="image" media="(max-width:700px)" fetchpriority="high">
-<link rel="preload" href="img/hero.webp" as="image" media="(min-width:701px)" fetchpriority="high">
-<link rel="stylesheet" href="style.css">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/src/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/src/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/img/hero-m.webp" as="image" media="(max-width:700px)" fetchpriority="high">
+<link rel="preload" href="/img/hero.webp" as="image" media="(min-width:701px)" fetchpriority="high">
+<link rel="stylesheet" href="/src/style.css">
 <script>if(!matchMedia("(prefers-reduced-motion:reduce)").matches){document.documentElement.className=location.hash.length>1?"js directo":"js";setTimeout(function(){if(!window.gsap)document.documentElement.classList.remove("js")},6000)}</script>
-<script src="config.js" defer></script>
-<script src="comun.js" defer></script>
-<script src="lib/gsap.min.js" defer></script>
-<script src="inicio.js" defer></script>
+<script type="module" src="/src/principal.js"></script>
 </head>
 <body class="inicio">
 <div class="telar" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
 <a class="salto" href="#coleccion">Ir a la colección</a>
 
 <header class="cab">
-  <a href="#inicio" class="cab-logo" aria-label="ARMODI, inicio"><img src="img/logo-w.webp" width="440" height="123" alt="ARMODI"></a>
+  <a href="#inicio" class="cab-logo" aria-label="ARMODI, inicio"><img src="/img/logo-w.webp" width="440" height="123" alt="ARMODI"></a>
   <nav aria-label="Principal" id="menu">
     <a href="#coleccion">Colección</a><a href="#mesas">Mesas</a><a href="#taller">El taller</a><a href="#envios">Envíos</a><a href="disena.html" class="nav-dis">Diseña tu cuadro</a>
   </nav>
@@ -41,7 +38,7 @@
 <section class="hero" id="inicio">
   <div class="hero-pin">
     <div class="pases">
-      <picture class="pase ve"><source media="(max-width:700px)" srcset="img/hero-m.webp"><img src="img/hero.webp" width="2000" height="1815" fetchpriority="high" alt="Sala con cuatro borlas entorchadas de ARMODI iluminadas sobre la pared"></picture>
+      <picture class="pase ve"><source media="(max-width:700px)" srcset="/img/hero-m.webp"><img src="/img/hero.webp" width="2000" height="1815" fetchpriority="high" alt="Sala con cuatro borlas entorchadas de ARMODI iluminadas sobre la pared"></picture>
     </div>
     <div class="hero-txt">
       <h1>Piezas que le dan alma <em>a tu casa</em></h1>
@@ -75,36 +72,36 @@
 </section>
 
 <section class="mesas" id="mesas">
-  <article class="mesa-p"><img src="img/saman.webp" width="1800" height="1000" loading="lazy" alt="Mesa de comedor de madera de samán y acero negro frente a un jardín">
+  <article class="mesa-p"><img src="/img/saman.webp" width="1800" height="1000" loading="lazy" alt="Mesa de comedor de madera de samán y acero negro frente a un jardín">
     <div class="mesa-t"><h2>Mesa de comedor en samán</h2><p>La calidez de la madera de samán se encuentra con la fuerza del acero negro.</p><a class="btn cla" data-wa="Hola, ARMODI. Me gustaría llevar a mi casa: Mesa de comedor en samán. ¿Está disponible y qué precio tiene?" aria-label="Llevar a mi casa: Mesa de comedor en samán">Llevar a mi casa</a></div></article>
-  <article class="mesa-p izq"><img src="img/azulejo.webp" width="1800" height="1000" loading="lazy" alt="Mesa de centro revestida en azulejo verde en una sala de madera y concreto">
+  <article class="mesa-p izq"><img src="/img/azulejo.webp" width="1800" height="1000" loading="lazy" alt="Mesa de centro revestida en azulejo verde en una sala de madera y concreto">
     <div class="mesa-t"><h2>Mesa de centro en azulejo</h2><p>Azulejo verde de acabado brillante. Geometría que habita el espacio.</p><a class="btn cla" data-wa="Hola, ARMODI. Me gustaría llevar a mi casa: Mesa de centro en azulejo. ¿Está disponible y qué precio tiene?" aria-label="Llevar a mi casa: Mesa de centro en azulejo">Llevar a mi casa</a></div></article>
 </section>
 
 <section class="taller" id="taller">
   <div class="val">
-    <div class="marco val-f"><img src="img/valentina.webp" width="1000" height="1213" loading="lazy" alt="Valentina Paño, arquitecta y fundadora de ARMODI, junto a sus cuadros y borlas"></div>
+    <div class="marco val-f"><img src="/img/valentina.webp" width="1000" height="1213" loading="lazy" alt="Valentina Paño, arquitecta y fundadora de ARMODI, junto a sus cuadros y borlas"></div>
     <div class="val-t"><h2>Valentina Paño</h2>
       <p class="gr">Arquitecta venezolana radicada en Santiago de los Caballeros y fundadora de ARMODI.</p>
       <p>En su taller, el arte, el mobiliario y el diseño son un mismo oficio. Cada pieza se piensa con ojos de arquitecta y se termina con manos de artesano.</p></div>
   </div>
   <ol class="proc">
-    <li><div class="marco"><img src="img/plano.webp" width="632" height="632" loading="lazy" alt="Plano ilustrado del cuadro Jakono con su medida y su paleta de colores"></div><h3>Se dibuja</h3><p>Medida y paleta, bloque por bloque.</p></li>
-    <li><div class="marco"><img src="img/fibra.webp" width="1000" height="904" loading="lazy" alt="Detalle de tubos envueltos en hilaza blanca, yute y tonos tierra"></div><h3>Se envuelve a mano</h3><p>Hilaza y yute, sobre cada pieza tubular.</p></li>
-    <li><div class="marco"><img src="img/jakono.webp" width="1000" height="917" loading="lazy" alt="Cuadro Jakono terminado sobre un sofá verde olivo"></div><h3>Llega a tu pared</h3><p>El Jakono terminado: 1.80 m × 90 cm.</p></li>
+    <li><div class="marco"><img src="/img/plano.webp" width="632" height="632" loading="lazy" alt="Plano ilustrado del cuadro Jakono con su medida y su paleta de colores"></div><h3>Se dibuja</h3><p>Medida y paleta, bloque por bloque.</p></li>
+    <li><div class="marco"><img src="/img/fibra.webp" width="1000" height="904" loading="lazy" alt="Detalle de tubos envueltos en hilaza blanca, yute y tonos tierra"></div><h3>Se envuelve a mano</h3><p>Hilaza y yute, sobre cada pieza tubular.</p></li>
+    <li><div class="marco"><img src="/img/jakono.webp" width="1000" height="917" loading="lazy" alt="Cuadro Jakono terminado sobre un sofá verde olivo"></div><h3>Llega a tu pared</h3><p>El Jakono terminado: 1.80 m × 90 cm.</p></li>
   </ol>
 </section>
 
 <section class="ellas">
   <h2>Diseñadas por sus dueñas</h2>
   <div class="ellas-g">
-    <figure class="el-1"><div class="marco"><img src="img/vilma.webp" width="1000" height="907" loading="lazy" alt="Cuatro borlas en beige y negro sobre una consola de madera"></div><figcaption><b>Vilma</b> diseñó este set de borlas a su gusto, y hoy lleva su nombre.</figcaption></figure>
-    <figure class="el-2"><div class="marco"><img src="img/miosotis.webp" width="680" height="980" loading="lazy" alt="Borla larga color crudo con piezas de cerámica en un comedor"></div><figcaption><b>Miosotis</b> eligió los colores, la cerámica y hasta el tamaño.</figcaption></figure>
+    <figure class="el-1"><div class="marco"><img src="/img/vilma.webp" width="1000" height="907" loading="lazy" alt="Cuatro borlas en beige y negro sobre una consola de madera"></div><figcaption><b>Vilma</b> diseñó este set de borlas a su gusto, y hoy lleva su nombre.</figcaption></figure>
+    <figure class="el-2"><div class="marco"><img src="/img/miosotis.webp" width="680" height="980" loading="lazy" alt="Borla larga color crudo con piezas de cerámica en un comedor"></div><figcaption><b>Miosotis</b> eligió los colores, la cerámica y hasta el tamaño.</figcaption></figure>
   </div>
 </section>
 
 <section class="env" id="envios">
-  <img src="img/terraza.webp" width="1600" height="889" loading="lazy" alt="Terraza caribeña frente al mar con lámparas y adornos de fibras naturales">
+  <img src="/img/terraza.webp" width="1600" height="889" loading="lazy" alt="Terraza caribeña frente al mar con lámparas y adornos de fibras naturales">
   <div class="env-t"><h2>Del Caribe a cualquier rincón del mundo</h2>
     <p>Cada pieza viaja cuidadosamente empaquetada. Dinos tu ciudad y te confirmamos costo y tiempo.</p>
     <a class="btn wa gr" data-wa="Hola, ARMODI. Quiero saber cuánto cuesta y cuánto tarda el envío a: "><svg aria-hidden="true"><use href="#i-wa"/></svg>Consultar mi envío</a></div>
@@ -114,9 +111,8 @@
 <footer class="pie">
   <div class="pie-f"><p>Arte, mobiliario y diseño.<br>Santiago de los Caballeros, República Dominicana</p>
   <p class="redes"><a href="https://www.instagram.com/armodird/" target="_blank" rel="noopener">Instagram</a><a href="https://www.facebook.com/armodird/" target="_blank" rel="noopener">Facebook</a><a href="https://www.tiktok.com/@armodi.rd" target="_blank" rel="noopener">TikTok</a><a href="https://www.youtube.com/@armodi" target="_blank" rel="noopener">YouTube</a></p></div>
-  <img class="pie-logo" src="img/logo-g.webp" width="1760" height="490" loading="lazy" alt="ARMODI">
+  <img class="pie-logo" src="/img/logo-g.webp" width="1760" height="490" loading="lazy" alt="ARMODI">
   <p class="demo">Página de muestra preparada por Novix Studio.</p>
 </footer>
-<script>addEventListener("load",function(){["motor.js","telon.js"].forEach(function(u){var s=document.createElement("script");s.src=u;s.async=false;document.body.appendChild(s)})})</script>
 </body>
 </html>

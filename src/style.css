@@ -257,3 +257,20 @@ dl{display:grid;grid-template-columns:auto 1fr;gap:9px 28px;font-size:1.15rem}dt
   .resumen{grid-template-columns:1fr 440px;padding-top:72px}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.cinta div{transform:none}}
+
+/* Teléfonos muy pequeños */
+.burg{flex:none}.ver button,.chip{white-space:nowrap}
+@media(max-width:389px){.ver button{padding:0 11px}.chip{padding:0 13px}.ver,.chip{font-size:.9375rem}}
+@media(max-width:350px){
+  .cab{gap:10px}.cab-logo img{width:100px}.cab-wa{padding:8px 14px}
+  .ver button{padding:0 9px}.chip{padding:0 12px}.ver,.chip{font-size:.875rem}.esc-top{inset:10px 8px auto}
+}
+
+/* Teléfono acostado */
+@media(max-height:520px) and (orientation:landscape){
+  .hero-pin,.mesa-p{min-height:0}.mesa-p{height:100svh}.mesa-t{padding-bottom:28px}
+  .hero-txt{bottom:22px;padding-right:80px}.hero-txt h1{font-size:clamp(1.7rem,11svh,2.9rem)}
+  .hero-lado p{margin:8px 0 12px;font-size:1rem}
+  .estudio .mesa{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start;overflow:clip}
+  .estudio .escena{position:sticky;top:68px}.estudio #vista{height:calc(100svh - 68px)}
+}

@@ -1,4 +1,7 @@
 /* Página principal: colección, animación de entrada y movimiento de la portada. */
+import { gsap } from "gsap";
+window.gsap = gsap;
+
 (function () {
   "use strict";
   const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)], js = document.documentElement.classList.contains("js");
@@ -12,7 +15,7 @@
     ["Entorchado Ocre & Arena", "Nudos hechos a mano. 52 pulgadas", "entorchado", 1000, 907, "Cuatro borlas entorchadas en ocre y arena sobre la pared"],
     ["Borlas en hilaza y mimbre", "Creadas junto a Deco World", "mimbre", 900, 950, "Dos borlas de hilaza con aros de mimbre junto a una lámpara"]
   ];
-  $("#pista").innerHTML = PIEZAS.map(([n, d, i, w, h, alt, pre]) => { n = n.replace("&", "&amp;"); return `<article class="pz"><div class="marco"><img src="img/${i}.webp" width="${w}" height="${h}" loading="lazy" decoding="async" alt="${alt}"></div>
+  $("#pista").innerHTML = PIEZAS.map(([n, d, i, w, h, alt, pre]) => { n = n.replace("&", "&amp;"); return `<article class="pz"><div class="marco"><img src="/img/${i}.webp" width="${w}" height="${h}" loading="lazy" decoding="async" alt="${alt}"></div>
     <h3>${n}</h3><p>${d}</p><div class="pz-ac"><a class="btn cla" target="_blank" rel="noopener" href="${window.waLink(`Hola, ARMODI. Me gustaría llevar a mi casa: ${n.replace("&amp;", "&")}. ¿Está disponible y qué precio tiene?`)}" aria-label="Llevar a mi casa: ${n}">Llevar a mi casa</a>${pre ? `<a class="lig" href="disena.html?desde=${pre}" aria-label="Crear mi versión de ${n}">Crear mi versión</a>` : ""}</div></article>`; }).join("") +
     `<article class="pz pz-fin"><p>¿Buscas apliques, lámparas, cojines o adornos de mesa?</p><a class="btn wa" target="_blank" rel="noopener" href="${window.waLink("Hola, ARMODI. Quiero ver los apliques, lámparas, cojines y adornos de mesa disponibles.")}"><svg aria-hidden="true"><use href="#i-wa"/></svg>Pedir el catálogo</a></article>`;
 
@@ -79,7 +82,7 @@
   };
   addEventListener("load", async () => {
     for (const f of FOTOS) {
-      const d = document.createElement("div"), im = new Image(); d.className = "pase p-" + f; im.alt = ""; im.src = `img/g-${f}${cel ? "-m" : ""}.webp`; d.append(im);
+      const d = document.createElement("div"), im = new Image(); d.className = "pase p-" + f; im.alt = ""; im.src = `/img/g-${f}${cel ? "-m" : ""}.webp`; d.append(im);
       try { await im.decode(); caja.append(d); } catch (_) {}
       if (!reloj) reloj = setInterval(pasar, 4500);
     }
