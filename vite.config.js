@@ -15,9 +15,14 @@ const estilosPrimero = {
   },
 };
 
+// Dirección pública de la página, para la foto que sale al compartir el enlace.
+// En Vercel se toma sola (también si luego se conecta un dominio propio).
+const SITIO = "https://" + (process.env.VERCEL_PROJECT_PRODUCTION_URL || "armodi-web.vercel.app");
+const direccion = { name: "direccion", transformIndexHtml: html => html.replaceAll("%SITIO%", SITIO) };
+
 export default defineConfig({
   appType: "mpa",
-  plugins: [estilosPrimero],
+  plugins: [direccion, estilosPrimero],
   server: { port: 4173, strictPort: true },
   preview: { port: 4174 },
   build: { rollupOptions: { input: ["index.html", "disena.html"] } },
